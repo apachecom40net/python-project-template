@@ -1,0 +1,27 @@
+# ruff.toml
+line-length = 88
+target-version = "py310"
+
+# Include notebooks
+extend-include = ["*.ipynb"]
+
+[lint]
+# Core rules: pycodestyle, pyflakes, isort
+select = ["E", "F", "I"]
+
+# Ignore rules that are noisy or conflict with formatters
+ignore = [
+  "E203",  # whitespace before ':'
+  "E501",  # line length (handled by formatter)
+]
+
+[lint.isort]
+combine-as-imports = true
+known-first-party = ["src"]
+
+[lint.per-file-ignores]
+# Notebooks are exploratory; be slightly more relaxed
+"*.ipynb" = [
+  "E402",  # imports not at top of file
+  "F401",  # unused imports
+]

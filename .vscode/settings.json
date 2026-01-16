@@ -1,0 +1,36 @@
+{
+  // --------------------
+  // Ruff: enable + behavior
+  // --------------------
+  "ruff.enable": true,
+  "ruff.organizeImports": true,
+
+  // --------------------
+  // Formatting
+  // --------------------
+  "editor.formatOnSave": true,
+
+  // Use Ruff as formatter for Python
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true
+  },
+
+  // Enable formatting in notebooks
+  "[jupyter]": {
+    "editor.formatOnSave": true
+  },
+  "notebook.formatOnSave.enabled": true,
+
+  // --------------------
+  // Disable other linters to avoid conflicts
+  // --------------------
+  "python.linting.enabled": false,
+
+  // --------------------
+  // Quality of life
+  // --------------------
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  }
+}
